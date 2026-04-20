@@ -1,0 +1,11 @@
+{
+  "name": "tomogachi-terminal",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "tomogachi": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
